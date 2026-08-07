@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Analysis outputs
+analysis_output*/
+analysis_controlled_gender_representation/
+analysis_fss_disparity_evolution/
+confusion_matrices/
+
+# Test artifacts
+test_checkpoint.json
+test_session_images/
+test_session_results_updated.json
+
+# Backup / copy files
+*\ copy.py
+*\ copy/
