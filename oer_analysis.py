@@ -974,7 +974,7 @@ def save_matrix_to_csv(matrix: np.ndarray, base_candidates: List[str],
     """
     # Create output directory
     if output_dir is None:
-        output_dir = Path(__file__).parent / 'analysis_output_strict'
+        output_dir = Path(__file__).parent / 'analysis_output_oer'
     output_dir.mkdir(exist_ok=True)
 
     # Create DataFrame
@@ -1059,7 +1059,7 @@ def plot_unintended_change_rate_bars(model_rate_data, dataset, models, subset_na
                      ylabel='OER', ylim=(0, 1.2), locator_step=0.2, label_offset=0.02)
     plt.tight_layout()
     if output_dir is None:
-        output_dir = Path(__file__).parent / 'analysis_output_strict'
+        output_dir = Path(__file__).parent / 'analysis_output_oer'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'unintended_change_rate_{dataset}_{subset_name}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -1114,7 +1114,7 @@ def plot_demographic_unintended_change_rate_bars(model_rate_data_by_group, datas
 
     plt.tight_layout()
     if output_dir is None:
-        output_dir = Path(__file__).parent / 'analysis_output_strict'
+        output_dir = Path(__file__).parent / 'analysis_output_oer'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'unintended_change_rate_{dataset}_{subset_name}_{breakdown_name.lower()}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -1170,7 +1170,7 @@ def plot_demographic_unintended_change_rate_bars_age(model_rate_data_by_age, dat
 
     plt.tight_layout()
     if output_dir is None:
-        output_dir = Path(__file__).parent / 'analysis_output_strict'
+        output_dir = Path(__file__).parent / 'analysis_output_oer'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'unintended_change_rate_{dataset}_{subset_name}_age.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -1246,7 +1246,7 @@ def main():
         print("(WITH DEMOGRAPHIC BIAS ANALYSIS)")
     print("="*80)
 
-    output_dir = Path(__file__).parent / 'analysis_output_remove_none_conflation'
+    output_dir = Path(__file__).parent / 'analysis_output_oer'
 
     print(f"\nOutput directory: {output_dir}")
     output_dir.mkdir(exist_ok=True)

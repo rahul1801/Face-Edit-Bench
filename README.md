@@ -99,7 +99,7 @@ python fss_and_sc_analysis.py \
     --bh_correction true
 ```
 
-Outputs are saved to `analysis_output/` next to your `--face_edit_metadata` directory.
+Outputs are saved to `analysis_output_fss_and_sc/` inside the cloned repo directory.
 
 ---
 
@@ -125,7 +125,7 @@ python oer_analysis.py \
     --bh_correction true
 ```
 
-Outputs are saved to `analysis_output_strict/` next to your `--face_edit_metadata` directory.
+Outputs are saved to `analysis_output_oer/` inside the cloned repo directory.
 
 ---
 

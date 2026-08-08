@@ -327,7 +327,7 @@ def plot_face_id_progression(model_step_data, dataset, models, subset_name, mode
     plt.tight_layout()
 
     # Save the plot
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'face_id_progression_{dataset}_{subset_name}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -354,7 +354,7 @@ def plot_semantic_consistency_bars(model_semantic_data, dataset, models, subset_
     _plot_model_bars(model_semantic_data, models, bar_colors, display_names_abbrev,
                      ylabel='SC Score', ylim=(0, 1.0), locator_step=0.2, label_offset=0.02)
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'semantic_consistency_{dataset}_{subset_name}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -404,7 +404,7 @@ def plot_demographic_semantic_consistency_bars(model_semantic_data_by_group, dat
     )
 
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'semantic_consistency_{dataset}_{subset_name}_{breakdown_name.lower()}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -434,7 +434,7 @@ def plot_face_id_drop_bars(model_drop_data, dataset, models, subset_name):
     _plot_model_bars(model_drop_data, models, bar_colors, display_names_abbrev,
                      ylabel='Drop$_{FSS}$ %', locator_step=20, label_offset=1.0)
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'face_id_drop_{dataset}_{subset_name}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -484,7 +484,7 @@ def plot_demographic_face_id_drop_bars(model_drop_data_by_group, dataset, models
     )
 
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'face_id_drop_{dataset}_{subset_name}_{breakdown_name.lower()}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -533,7 +533,7 @@ def plot_demographic_semantic_consistency_bars_age(model_semantic_data_by_age, d
     )
 
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'semantic_consistency_{dataset}_{subset_name}_age.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -583,7 +583,7 @@ def plot_demographic_face_id_drop_bars_age(model_drop_data_by_age, dataset, mode
     )
 
     plt.tight_layout()
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'face_id_drop_{dataset}_{subset_name}_age.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -704,7 +704,7 @@ def plot_demographic_face_id_progression(model_step_data_by_group, dataset, mode
     plt.tight_layout()
 
     # Save the plot
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
     plot_path = output_dir / f'face_id_progression_{dataset}_{subset_name}_{breakdown_name.lower()}.png'
     plt.savefig(plot_path, dpi=300, bbox_inches='tight')
@@ -936,7 +936,7 @@ def print_gender_pvalue_table(dataset, subset_name, breakdown_name, models,
     print(f"{'='*100}\n")
 
     # Prepare output directory for CSV files
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
 
     # Prepare CSV data
@@ -1065,7 +1065,7 @@ def print_intersectional_pvalue_table(dataset, subset_name, breakdown_name, mode
     print(f"{'='*100}\n")
 
     # Prepare output directory for CSV files
-    output_dir = Path(__file__).parent / 'analysis_output'
+    output_dir = Path(__file__).parent / 'analysis_output_fss_and_sc'
     output_dir.mkdir(exist_ok=True)
 
     # Prepare CSV data
