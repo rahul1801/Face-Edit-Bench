@@ -2,7 +2,7 @@
 
 ![Teaser](artifacts/face_edit_bench.drawio.png)
 
-We released a benchmark for evaluating text-guided editing models across identity preservation, semantic consistency, and overediting — broken down by demographic subgroups.
+We released a benchmark for evaluating text-guided editing models across identity preservation, semantic consistency, and overediting — broken down by demographic subgroups. This work is part of our ACMMM 2026 Oral paper: https://arxiv.org/pdf/2608.28802.
 
 ---
 
