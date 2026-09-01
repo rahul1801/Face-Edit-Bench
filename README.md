@@ -1,8 +1,8 @@
-# Face-Edit-Bench
+# Face-Edit Benchmarking
 
 ![Teaser](artifacts/face_edit_bench.drawio.png)
 
-**Face-Edit-Bench** is a benchmark for evaluating facial attribute editing models across identity preservation, semantic consistency, and unintended side effects — broken down by demographic subgroups.
+We released a benchmark for evaluating text-guided editing models across identity preservation, semantic consistency, and overediting — broken down by demographic subgroups.
 
 ---
 
