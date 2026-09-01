@@ -11,7 +11,7 @@
 | Script | Metrics |
 |--------|---------|
 | `fss_and_sc_analysis.py` | **FSS** (Face Similarity Score) — identity preservation across edit steps; **SC** (Semantic Consistency) — edit instruction fidelity; **Drop_FSS** — relative FSS drop from base to edits |
-| `oer_analysis.py` | **OER** (Off-diagonal Edit Rate) — rate of unintended attribute changes triggered by an edit |
+| `oer_analysis.py` | **OER** (Overediting Rate) — rate of unintended attribute changes triggered by an edit |
 | `compare_human_vlm_annotations.py` | Agreement between human annotations and VLM predictions on facial attribute distributions |
 
 ---
@@ -55,7 +55,7 @@ Extract the results archive:
 tar -xzf face_edit_bench_data/face_edit_results_metadata.tar.gz -C face_edit_bench_data/
 ```
 
-After extraction your data directory should look like:
+After extraction, your data directory should look like:
 
 ```
 face_edit_bench_data/
@@ -103,7 +103,7 @@ Outputs are saved to `analysis_output_fss_and_sc/` inside the cloned repo direct
 
 ---
 
-### OER (Unintended Edit Rate)
+### OER (Overediting Rate)
 
 ```bash
 python oer_analysis.py \
